@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Galactic Downloader</title>
+    <meta name="description" content="Terms of Service for Galactic YouTube Downloader">
+    <link rel="icon" type="image/png" href="app_icon.png">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --sith-red: #DC2626;
+            --sith-red-dark: #991B1B;
+            --sith-red-light: #FF4444;
+            --bg-dark: #0A0E1A;
+            --bg-darker: #050810;
+            --glass: rgba(15, 20, 40, 0.75);
+            --text-primary: #F8FAFC;
+            --text-secondary: #94A3B8;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--bg-dark) 0%, #1A0A1A 50%, var(--bg-darker) 100%);
+            color: var(--text-primary);
+            overflow-x: hidden;
+            min-height: 100vh;
+            line-height: 1.8;
+        }
+
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .star {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: #fff;
+            border-radius: 50%;
+            animation: twinkle 3s infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 1; }
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .glass-card {
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border-radius: 24px;
+            padding: 60px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+            margin-bottom: 30px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--sith-red-light);
+            text-decoration: none;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: var(--text-primary);
+            transform: translateX(-5px);
+        }
+
+        .title {
+            font-family: 'Consolas', monospace;
+            font-size: 48px;
+            font-weight: bold;
+            background: linear-gradient(135deg, var(--sith-red), var(--sith-red-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .last-updated {
+            color: var(--text-secondary);
+            font-size: 14px;
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: var(--sith-red-light);
+            font-size: 28px;
+            margin: 40px 0 20px 0;
+            border-left: 4px solid var(--sith-red);
+            padding-left: 20px;
+        }
+
+        h3 {
+            color: var(--sith-red-light);
+            font-size: 22px;
+            margin: 30px 0 15px 0;
+        }
+
+        p {
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 20px;
+            color: var(--text-secondary);
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .warning-box {
+            background: rgba(220, 38, 38, 0.15);
+            border: 2px solid var(--sith-red);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+
+        .warning-box h3 {
+            margin-top: 0;
+        }
+
+        strong {
+            color: var(--text-primary);
+        }
+
+        a {
+            color: var(--sith-red-light);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 60px;
+        }
+
+        .footer a {
+            color: var(--sith-red);
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .glass-card {
+                padding: 30px 20px;
+            }
+            .title {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="stars" id="stars"></div>
+
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to Home</a>
+
+        <div class="glass-card">
+            <div class="header">
+                <h1 class="title">Terms of Service</h1>
+                <p class="last-updated"><strong>Last Updated:</strong> February 12, 2026</p>
+            </div>
+
+            <p>
+                Welcome to Galactic YouTube Downloader ("the App", "we", "our"). By downloading, installing, or using this application, 
+                you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use the App.
+            </p>
+
+            <h2>1. Acceptance of Terms</h2>
+            
+            <p>
+                By accessing or using Galactic YouTube Downloader, you acknowledge that you have read, understood, and agree to be bound 
+                by these Terms of Service and our <a href="privacy.html">Privacy Policy</a>.
+            </p>
+
+            <h2>2. License Grant</h2>
+            
+            <p>
+                We grant you a limited, non-exclusive, non-transferable, revocable license to use Galactic YouTube Downloader for personal, 
+                non-commercial purposes, subject to these terms.
+            </p>
+
+            <h3>You May:</h3>
+            <ul>
+                <li>Download and install the App on your personal devices</li>
+                <li>Use the App to download videos for personal, offline viewing</li>
+                <li>Use the built-in YouTube browser for authentication purposes</li>
+            </ul>
+
+            <h3>You May NOT:</h3>
+            <ul>
+                <li>Use the App for commercial purposes or resale</li>
+                <li>Redistribute, modify, or reverse-engineer the App</li>
+                <li>Use the App to violate any third-party rights or applicable laws</li>
+                <li>Attempt to bypass or disable any security features</li>
+            </ul>
+
+            <h2>3. User Responsibilities</h2>
+            
+            <div class="warning-box">
+                <h3>⚠️ Important: Third-Party Terms</h3>
+                <p>
+                    You are solely responsible for ensuring your use of downloaded content complies with YouTube's Terms of Service, 
+                    copyright laws, and any other applicable regulations. We do not condone or encourage copyright infringement.
+                </p>
+            </div>
+
+            <p>By using this App, you agree to:</p>
+            <ul>
+                <li><strong>Respect Copyright:</strong> Only download content you have the right to download (e.g., your own videos, Creative Commons content, or content with explicit permission)</li>
+                <li><strong>Comply with YouTube's ToS:</strong> Follow all terms and conditions set by YouTube and other video platforms</li>
+                <li><strong>Use Legally:</strong> Not use the App for any illegal, harmful, or unauthorized purposes</li>
+                <li><strong>Accurate Information:</strong> Provide accurate information when using Google authentication features</li>
+            </ul>
+
+            <h2>4. Google Authentication</h2>
+            
+            <p>
+                The App includes a built-in YouTube browser that allows you to sign in with your Google account. By using this feature:
+            </p>
+            <ul>
+                <li>You acknowledge that we only access basic profile information (email, name) as described in our <a href="privacy.html">Privacy Policy</a></li>
+                <li>Your Google account credentials are handled directly by Google's authentication system</li>
+                <li>Cookies extracted from the browser are stored locally on your device and used only for yt-dlp functionality</li>
+                <li>You can revoke access at any time through your Google Account settings</li>
+            </ul>
+
+            <h2>5. Disclaimer of Warranties</h2>
+            
+            <p>
+                Galactic YouTube Downloader is provided <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> without warranties of any kind, either express or implied, including but not limited to:
+            </p>
+            <ul>
+                <li>Merchantability or fitness for a particular purpose</li>
+                <li>Non-infringement of third-party rights</li>
+                <li>Uninterrupted, error-free, or secure operation</li>
+                <li>Accuracy or reliability of downloaded content</li>
+            </ul>
+
+            <h2>6. Limitation of Liability</h2>
+            
+            <p>
+                To the maximum extent permitted by law, the developers of Galactic YouTube Downloader shall not be liable for any:
+            </p>
+            <ul>
+                <li>Direct, indirect, incidental, consequential, or punitive damages</li>
+                <li>Loss of data, revenue, or profits</li>
+                <li>Damages resulting from your use or inability to use the App</li>
+                <li>Unauthorized access to your data or devices</li>
+                <li>Legal consequences arising from your misuse of downloaded content</li>
+            </ul>
+
+            <h2>7. Third-Party Tools and Services</h2>
+            
+            <p>
+                The App relies on third-party open-source tools, including:
+            </p>
+            <ul>
+                <li><strong>yt-dlp:</strong> Video downloading engine (subject to its own license)</li>
+                <li><strong>Google OAuth:</strong> Authentication services (subject to Google's Terms of Service)</li>
+            </ul>
+            <p>
+                We are not responsible for changes, outages, or issues with these third-party services.
+            </p>
+
+            <h2>8. Updates and Modifications</h2>
+            
+            <p>
+                We reserve the right to:
+            </p>
+            <ul>
+                <li>Modify, update, or discontinue the App at any time without prior notice</li>
+                <li>Change these Terms of Service (with updated "Last Updated" date)</li>
+                <li>Limit or restrict access to the App for maintenance or security reasons</li>
+            </ul>
+            <p>
+                Continued use of the App after changes constitutes acceptance of the new terms.
+            </p>
+
+            <h2>9. Termination</h2>
+            
+            <p>
+                We reserve the right to terminate or suspend your access to the App immediately, without prior notice, if:
+            </p>
+            <ul>
+                <li>You violate these Terms of Service</li>
+                <li>You use the App for illegal or harmful purposes</li>
+                <li>We are required to do so by law or regulatory authorities</li>
+            </ul>
+
+            <h2>10. Governing Law</h2>
+            
+            <p>
+                These Terms of Service shall be governed by and construed in accordance with the laws of India, 
+                without regard to its conflict of law provisions.
+            </p>
+
+            <h2>11. Contact Information</h2>
+            
+            <p>
+                If you have any questions, concerns, or feedback regarding these Terms of Service, please contact us:
+            </p>
+            <ul>
+                <li><strong>Email:</strong> <a href="mailto:darthnexas@gmail.com">darthnexas@gmail.com</a></li>
+                <li><strong>Developer:</strong> Anuraj Roy</li>
+            </ul>
+
+            <div class="warning-box">
+                <h3>🎯 Fair Use Reminder</h3>
+                <p>
+                    This tool is designed for <strong>personal, educational, and fair use purposes only</strong>. Always respect content creators' 
+                    rights and use downloaded material responsibly. If you enjoy a creator's work, consider supporting them through official channels.
+                </p>
+            </div>
+
+            <h2>12. Entire Agreement</h2>
+            
+            <p>
+                These Terms of Service, together with our <a href="privacy.html">Privacy Policy</a>, constitute the entire agreement 
+                between you and Galactic YouTube Downloader regarding your use of the App.
+            </p>
+
+            <p style="margin-top: 40px; font-style: italic; color: var(--text-secondary);">
+                By using Galactic YouTube Downloader, you acknowledge that you have read and understood these Terms of Service 
+                and agree to be bound by them.
+            </p>
+        </div>
+
+        <div class="footer">
+            <p>
+                <a href="index.html">Home</a> | 
+                <a href="privacy.html">Privacy Policy</a> | 
+                <a href="mailto:darthnexas@gmail.com">Contact</a>
+            </p>
+            <p style="margin-top: 20px; color: var(--text-secondary); font-size: 14px;">
+                Galactic YouTube Downloader © 2026 | Made by <a href="mailto:darthnexas@gmail.com">ANURAJ ROY</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Create animated stars
+        const starsContainer = document.getElementById('stars');
+        for (let i = 0; i < 100; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.animationDelay = Math.random() * 3 + 's';
+            starsContainer.appendChild(star);
+        }
+    </script>
+</body>
+</html>
